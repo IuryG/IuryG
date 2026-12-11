@@ -1,4 +1,4 @@
-### Me Iury 👋
+### Me chamo Iury 👋
 
 Estudante de programação. Construo apps e sites com **React**, **Next.js** e **Three.js**: de um app de estudo para Windows com sincronização na nuvem a sites com 3D em tempo real no navegador.
 
